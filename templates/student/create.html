@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block 'content' %}
+on va creer un etudiant
+<form method ="post">
+    {% csrf_token %}
+    {{student_form}}
+<button type="submit">Submit</button>
+</form>
+{%endblock%}

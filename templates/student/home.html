@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block 'content' %}
+ mon contenu
+ <ul>
+{% for student in students %}
+<li>
+    {{student.name}}-{{student.level}}
+    [<a href="{%url 'edit-student' student.id%}">Edit</a>]
+    [<a href="{%url 'delete-student' student.id%}">delete</a>]
+
+</li>
+
+{% endfor %}
+</ul>
+{%endblock%}
